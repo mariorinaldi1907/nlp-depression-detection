@@ -61,4 +61,4 @@ Python, pandas, scikit-learn, NLTK, PyTorch, Hugging Face Transformers, Matplotl
 
 ## Background
 
-Coursework for the Natural Language Processing module of my BSc Computer Science (University of London).
+Coursework for the Natural Language Processing module of my BSc Computer Science.
