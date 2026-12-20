@@ -1,0 +1,12 @@
+pandas
+numpy<2  # torch 2.2, the last Intel-Mac build, needs NumPy 1.x
+matplotlib
+seaborn
+wordcloud
+nltk
+scikit-learn
+torch
+transformers
+accelerate
+tqdm
+jupyter

@@ -1,0 +1,7 @@
+data/*.csv
+bert_results/
+logs/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
